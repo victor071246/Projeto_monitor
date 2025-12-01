@@ -1,0 +1,88 @@
+{
+  "db_name": "PostgreSQL",
+  "query": "\n        SELECT id, hostname, ip, servidor_dns,\n            tempo_ativo_seg,\n            tempo_ativo_total_seg_semana,\n            tempo_ativo_total_dia_atual,\n            tempo_inativo_seg,\n            ultima_vez_ativo,\n            ultima_vez_desligado,\n            uso_ram_percent::FLOAT8 AS uso_ram_percent,\n            uso_processamento_percent::FLOAT8 AS uso_processamento_percent\n        FROM servidores\n        WHERE id = $1\n        ",
+  "describe": {
+    "columns": [
+      {
+        "ordinal": 0,
+        "name": "id",
+        "type_info": "Int4"
+      },
+      {
+        "ordinal": 1,
+        "name": "hostname",
+        "type_info": "Text"
+      },
+      {
+        "ordinal": 2,
+        "name": "ip",
+        "type_info": "Inet"
+      },
+      {
+        "ordinal": 3,
+        "name": "servidor_dns",
+        "type_info": "Text"
+      },
+      {
+        "ordinal": 4,
+        "name": "tempo_ativo_seg",
+        "type_info": "Int8"
+      },
+      {
+        "ordinal": 5,
+        "name": "tempo_ativo_total_seg_semana",
+        "type_info": "Int8"
+      },
+      {
+        "ordinal": 6,
+        "name": "tempo_ativo_total_dia_atual",
+        "type_info": "Int8"
+      },
+      {
+        "ordinal": 7,
+        "name": "tempo_inativo_seg",
+        "type_info": "Int8"
+      },
+      {
+        "ordinal": 8,
+        "name": "ultima_vez_ativo",
+        "type_info": "Timestamptz"
+      },
+      {
+        "ordinal": 9,
+        "name": "ultima_vez_desligado",
+        "type_info": "Timestamptz"
+      },
+      {
+        "ordinal": 10,
+        "name": "uso_ram_percent",
+        "type_info": "Float8"
+      },
+      {
+        "ordinal": 11,
+        "name": "uso_processamento_percent",
+        "type_info": "Float8"
+      }
+    ],
+    "parameters": {
+      "Left": [
+        "Int4"
+      ]
+    },
+    "nullable": [
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false,
+      false,
+      true,
+      true,
+      null,
+      null
+    ]
+  },
+  "hash": "d0367d5cd1b865f15eed7a0656b0a7efd10cf7067fd521f93d80a9bb3c1f2014"
+}

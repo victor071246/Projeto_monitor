@@ -1,2 +1,2 @@
 pub mod connection;
-pub mod servidor_repository;
+pub mod servidores_repository;
